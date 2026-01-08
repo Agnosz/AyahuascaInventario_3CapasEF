@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9f3574d7a41941239c8279d6baf71010" Name="Diagram1">
+        <EntityTypeShape EntityType="AyahuascaModel.TB_ABASTECIMIENTO" Width="1.5" PointX="5.25" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_BEBIDA" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_CATEGORIA" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_DETALLE_ORDEN_DE_PEDIDO" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_EMPLEADO" Width="1.5" PointX="0.75" PointY="11.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_HISTORIAL_MOVIMIENTO" Width="1.5" PointX="5.25" PointY="12.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_INVENTARIO" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_ORDEN_DE_PEDIDO" Width="1.5" PointX="3" PointY="14.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_PRODUCTO" Width="1.5" PointX="3" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_PROVEEDOR" Width="1.5" PointX="0.75" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_RECETA_BEBIDA" Width="1.5" PointX="8.25" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_UBIGEO" Width="1.5" PointX="1.5" PointY="22.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_UNIDAD_DE_MEDIDA" Width="1.5" PointX="0.75" PointY="4.125" IsExpanded="true" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_ABASTE__ID_Po__5DCAEF64" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_ABASTE__ID_Pr__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_RECETA__ID_Be__6477ECF3" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_PRODUC__ID_Ca__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_DETALL__ID_Po__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_DETALL__Num_o__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_INVENT__ID_Em__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_ORDEN___ID_Em__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_HISTOR__ID_Po__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_ORDEN___ID_Pr__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_PRODUC__ID_Un__6754599E" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_RECETA__ID_Po__5EBF139D" ManuallyRouted="false" />
+        <AssociationConnector Association="AyahuascaModel.FK__TB_PROVEE__ID_Ub__66603565" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="AyahuascaModel.TB_USUARIOS" Width="1.5" PointX="7.375" PointY="3.75" />
+        <EntityTypeShape EntityType="AyahuascaModel.vw_Vistaordendepedido" Width="1.5" PointX="9.375" PointY="0.75" />
+        <EntityTypeShape EntityType="AyahuascaModel.vw_Vistaproveedor" Width="1.5" PointX="7.375" PointY="9.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

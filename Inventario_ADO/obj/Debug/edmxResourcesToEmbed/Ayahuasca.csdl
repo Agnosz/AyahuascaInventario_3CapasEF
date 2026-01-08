@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="AyahuascaModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="TB_ABASTECIMIENTO">
+    <Key>
+      <PropertyRef Name="ID_Proveedor" />
+      <PropertyRef Name="ID_Poducto" />
+    </Key>
+    <Property Name="ID_Proveedor" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="ID_Poducto" Type="Int32" Nullable="false" />
+    <Property Name="Prec_costo_producto" Type="Decimal" Precision="19" Scale="4" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_ABASTE__ID_Po__5DCAEF64" FromRole="TB_ABASTECIMIENTO" ToRole="TB_PRODUCTO" />
+    <NavigationProperty Name="TB_PROVEEDOR" Relationship="Self.FK__TB_ABASTE__ID_Pr__571DF1D5" FromRole="TB_ABASTECIMIENTO" ToRole="TB_PROVEEDOR" />
+  </EntityType>
+  <EntityType Name="TB_BEBIDA">
+    <Key>
+      <PropertyRef Name="ID_Bebida" />
+    </Key>
+    <Property Name="ID_Bebida" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nom_bebida" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Tip_de_bebida" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Est_bebida" Type="Int32" />
+    <Property Name="Foto_bebida" Type="Binary" MaxLength="Max" FixedLength="false" />
+    <NavigationProperty Name="TB_RECETA_BEBIDA" Relationship="Self.FK__TB_RECETA__ID_Be__6477ECF3" FromRole="TB_BEBIDA" ToRole="TB_RECETA_BEBIDA" />
+  </EntityType>
+  <EntityType Name="TB_CATEGORIA">
+    <Key>
+      <PropertyRef Name="ID_Categoria" />
+    </Key>
+    <Property Name="ID_Categoria" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nom_categoria" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_PRODUC__ID_Ca__656C112C" FromRole="TB_CATEGORIA" ToRole="TB_PRODUCTO" />
+  </EntityType>
+  <EntityType Name="TB_DETALLE_ORDEN_DE_PEDIDO">
+    <Key>
+      <PropertyRef Name="Num_orden_de_pedido" />
+      <PropertyRef Name="ID_Poducto" />
+    </Key>
+    <Property Name="Num_orden_de_pedido" Type="String" MaxLength="6" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="ID_Poducto" Type="Int32" Nullable="false" />
+    <Property Name="Cant_pedido_producto" Type="Decimal" Precision="5" Scale="2" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_DETALL__ID_Po__60A75C0F" FromRole="TB_DETALLE_ORDEN_DE_PEDIDO" ToRole="TB_PRODUCTO" />
+    <NavigationProperty Name="TB_ORDEN_DE_PEDIDO" Relationship="Self.FK__TB_DETALL__Num_o__5812160E" FromRole="TB_DETALLE_ORDEN_DE_PEDIDO" ToRole="TB_ORDEN_DE_PEDIDO" />
+  </EntityType>
+  <EntityType Name="TB_EMPLEADO">
+    <Key>
+      <PropertyRef Name="ID_Empleado" />
+    </Key>
+    <Property Name="ID_Empleado" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nom_Empleado" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Ape_Empleado" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Tipo_documento_de_identidad_empleado" Type="Int32" Nullable="false" />
+    <Property Name="Num_documento_identidad_empleado" Type="String" MaxLength="12" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Car_empleado" Type="Int32" Nullable="false" />
+    <Property Name="Fec_ingreso_empleado" Type="DateTime" Precision="0" />
+    <Property Name="Tel_empleado" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Name="Email_empleado" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="Sexo_empleado" Type="String" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Name="Dir_empleado" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Cont_adicional_empleado" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Name="Foto_empleado" Type="Binary" MaxLength="Max" FixedLength="false" />
+    <Property Name="Usr_Reg" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Fec_Reg" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Usr_Ult_Mod" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Ult_Mod" Type="DateTime" Precision="3" />
+    <Property Name="Est" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TB_INVENTARIO" Relationship="Self.FK__TB_INVENT__ID_Em__59FA5E80" FromRole="TB_EMPLEADO" ToRole="TB_INVENTARIO" />
+    <NavigationProperty Name="TB_ORDEN_DE_PEDIDO" Relationship="Self.FK__TB_ORDEN___ID_Em__59063A47" FromRole="TB_EMPLEADO" ToRole="TB_ORDEN_DE_PEDIDO" />
+  </EntityType>
+  <EntityType Name="TB_HISTORIAL_MOVIMIENTO">
+    <Key>
+      <PropertyRef Name="ID_Historial_movimiento" />
+    </Key>
+    <Property Name="ID_Historial_movimiento" Type="String" MaxLength="14" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="Tipo_movimiento" Type="Int32" />
+    <Property Name="ID_Producto" Type="Int32" />
+    <Property Name="Fec_historial_de_movimiento" Type="DateTime" Precision="0" />
+    <Property Name="Cant_historial_de_movimiento" Type="Decimal" Precision="5" Scale="2" />
+    <Property Name="Usu_Registro" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_HISTOR__ID_Po__619B8048" FromRole="TB_HISTORIAL_MOVIMIENTO" ToRole="TB_PRODUCTO" />
+  </EntityType>
+  <EntityType Name="TB_INVENTARIO">
+    <Key>
+      <PropertyRef Name="ID_Inventario" />
+    </Key>
+    <Property Name="ID_Inventario" Type="String" MaxLength="8" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="Tipo_inventario" Type="Int32" Nullable="false" />
+    <Property Name="Fec_inventario" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Cant_inicial_inventario" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="Cant_ingreso_inventario" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="Cant_salida_inventario" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="Stk_final_fisico" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="ID_Empleado" Type="Int32" Nullable="false" />
+    <Property Name="Usr_Reg" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Fec_Reg" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Usr_Ult_Mod" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Ult_Mod" Type="DateTime" Precision="3" />
+    <Property Name="Est" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TB_EMPLEADO" Relationship="Self.FK__TB_INVENT__ID_Em__59FA5E80" FromRole="TB_INVENTARIO" ToRole="TB_EMPLEADO" />
+  </EntityType>
+  <EntityType Name="TB_ORDEN_DE_PEDIDO">
+    <Key>
+      <PropertyRef Name="Num_orden_de_pedido" />
+    </Key>
+    <Property Name="Num_orden_de_pedido" Type="String" MaxLength="6" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Tot_orden_de_pedido" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Fec_orden_de_pedido" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="ID_Proveedor" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="ID_Empleado" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TB_DETALLE_ORDEN_DE_PEDIDO" Relationship="Self.FK__TB_DETALL__Num_o__5812160E" FromRole="TB_ORDEN_DE_PEDIDO" ToRole="TB_DETALLE_ORDEN_DE_PEDIDO" />
+    <NavigationProperty Name="TB_EMPLEADO" Relationship="Self.FK__TB_ORDEN___ID_Em__59063A47" FromRole="TB_ORDEN_DE_PEDIDO" ToRole="TB_EMPLEADO" />
+    <NavigationProperty Name="TB_PROVEEDOR" Relationship="Self.FK__TB_ORDEN___ID_Pr__5629CD9C" FromRole="TB_ORDEN_DE_PEDIDO" ToRole="TB_PROVEEDOR" />
+  </EntityType>
+  <EntityType Name="TB_PRODUCTO">
+    <Key>
+      <PropertyRef Name="ID_Producto" />
+    </Key>
+    <Property Name="ID_Producto" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nom_producto" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="ID_Categoria" Type="Int32" Nullable="false" />
+    <Property Name="ID_Unidad_de_medida" Type="Int32" Nullable="false" />
+    <Property Name="Fac_medida_producto" Type="String" MaxLength="5" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Pre_producto" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Stk_actual" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="Est_producto" Type="Int32" Nullable="false" />
+    <Property Name="Ctrl_diario" Type="Int32" Nullable="false" />
+    <Property Name="Usr_Reg" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Fec_Reg" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Usr_Ult_Mod" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Ult_Mod" Type="DateTime" Precision="3" />
+    <Property Name="Est" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TB_ABASTECIMIENTO" Relationship="Self.FK__TB_ABASTE__ID_Po__5DCAEF64" FromRole="TB_PRODUCTO" ToRole="TB_ABASTECIMIENTO" />
+    <NavigationProperty Name="TB_CATEGORIA" Relationship="Self.FK__TB_PRODUC__ID_Ca__656C112C" FromRole="TB_PRODUCTO" ToRole="TB_CATEGORIA" />
+    <NavigationProperty Name="TB_DETALLE_ORDEN_DE_PEDIDO" Relationship="Self.FK__TB_DETALL__ID_Po__60A75C0F" FromRole="TB_PRODUCTO" ToRole="TB_DETALLE_ORDEN_DE_PEDIDO" />
+    <NavigationProperty Name="TB_HISTORIAL_MOVIMIENTO" Relationship="Self.FK__TB_HISTOR__ID_Po__619B8048" FromRole="TB_PRODUCTO" ToRole="TB_HISTORIAL_MOVIMIENTO" />
+    <NavigationProperty Name="TB_UNIDAD_DE_MEDIDA" Relationship="Self.FK__TB_PRODUC__ID_Un__6754599E" FromRole="TB_PRODUCTO" ToRole="TB_UNIDAD_DE_MEDIDA" />
+    <NavigationProperty Name="TB_RECETA_BEBIDA" Relationship="Self.FK__TB_RECETA__ID_Po__5EBF139D" FromRole="TB_PRODUCTO" ToRole="TB_RECETA_BEBIDA" />
+  </EntityType>
+  <EntityType Name="TB_PROVEEDOR">
+    <Key>
+      <PropertyRef Name="ID_Proveedor" />
+    </Key>
+    <Property Name="ID_Proveedor" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="RUC_proveedor" Type="String" MaxLength="11" FixedLength="true" Unicode="false" Nullable="false" />
+    <Property Name="Raz_soc_proveedor" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Con_proveedor" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Tel_proveedor" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Name="Email_proveedor" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Dir_proveedor" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Est_proveedor" Type="Int32" Nullable="false" />
+    <Property Name="ID_Ubigeo" Type="String" MaxLength="6" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="Usr_Reg" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Reg" Type="DateTime" Precision="3" />
+    <Property Name="Usr_Ult_Mod" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Ult_Mod" Type="DateTime" Precision="3" />
+    <Property Name="Est" Type="Int32" />
+    <NavigationProperty Name="TB_ABASTECIMIENTO" Relationship="Self.FK__TB_ABASTE__ID_Pr__571DF1D5" FromRole="TB_PROVEEDOR" ToRole="TB_ABASTECIMIENTO" />
+    <NavigationProperty Name="TB_ORDEN_DE_PEDIDO" Relationship="Self.FK__TB_ORDEN___ID_Pr__5629CD9C" FromRole="TB_PROVEEDOR" ToRole="TB_ORDEN_DE_PEDIDO" />
+    <NavigationProperty Name="TB_UBIGEO" Relationship="Self.FK__TB_PROVEE__ID_Ub__66603565" FromRole="TB_PROVEEDOR" ToRole="TB_UBIGEO" />
+  </EntityType>
+  <EntityType Name="TB_RECETA_BEBIDA">
+    <Key>
+      <PropertyRef Name="ID_Bebida" />
+      <PropertyRef Name="ID_Poducto" />
+    </Key>
+    <Property Name="ID_Bebida" Type="Int32" Nullable="false" />
+    <Property Name="Cant_producto_receta" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="ID_Poducto" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TB_BEBIDA" Relationship="Self.FK__TB_RECETA__ID_Be__6477ECF3" FromRole="TB_RECETA_BEBIDA" ToRole="TB_BEBIDA" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_RECETA__ID_Po__5EBF139D" FromRole="TB_RECETA_BEBIDA" ToRole="TB_PRODUCTO" />
+  </EntityType>
+  <EntityType Name="TB_UBIGEO">
+    <Key>
+      <PropertyRef Name="ID_Ubigeo" />
+    </Key>
+    <Property Name="ID_Ubigeo" Type="String" MaxLength="6" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="IdDepa" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="IdProv" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="IdDist" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Departamento" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Provincia" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Distrito" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TB_PROVEEDOR" Relationship="Self.FK__TB_PROVEE__ID_Ub__66603565" FromRole="TB_UBIGEO" ToRole="TB_PROVEEDOR" />
+  </EntityType>
+  <EntityType Name="TB_UNIDAD_DE_MEDIDA">
+    <Key>
+      <PropertyRef Name="ID_Unidad_de_medida" />
+    </Key>
+    <Property Name="ID_Unidad_de_medida" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nom_unidad_de_medida" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="TB_PRODUCTO" Relationship="Self.FK__TB_PRODUC__ID_Un__6754599E" FromRole="TB_UNIDAD_DE_MEDIDA" ToRole="TB_PRODUCTO" />
+  </EntityType>
+  <Association Name="FK__TB_ABASTE__ID_Po__5DCAEF64">
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="1" />
+    <End Role="TB_ABASTECIMIENTO" Type="Self.TB_ABASTECIMIENTO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Producto" />
+      </Principal>
+      <Dependent Role="TB_ABASTECIMIENTO">
+        <PropertyRef Name="ID_Poducto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_ABASTE__ID_Pr__571DF1D5">
+    <End Role="TB_PROVEEDOR" Type="Self.TB_PROVEEDOR" Multiplicity="1" />
+    <End Role="TB_ABASTECIMIENTO" Type="Self.TB_ABASTECIMIENTO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PROVEEDOR">
+        <PropertyRef Name="ID_Proveedor" />
+      </Principal>
+      <Dependent Role="TB_ABASTECIMIENTO">
+        <PropertyRef Name="ID_Proveedor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_RECETA__ID_Be__6477ECF3">
+    <End Role="TB_BEBIDA" Type="Self.TB_BEBIDA" Multiplicity="1" />
+    <End Role="TB_RECETA_BEBIDA" Type="Self.TB_RECETA_BEBIDA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_BEBIDA">
+        <PropertyRef Name="ID_Bebida" />
+      </Principal>
+      <Dependent Role="TB_RECETA_BEBIDA">
+        <PropertyRef Name="ID_Bebida" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_PRODUC__ID_Ca__656C112C">
+    <End Role="TB_CATEGORIA" Type="Self.TB_CATEGORIA" Multiplicity="1" />
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_CATEGORIA">
+        <PropertyRef Name="ID_Categoria" />
+      </Principal>
+      <Dependent Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Categoria" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_DETALL__ID_Po__60A75C0F">
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="1" />
+    <End Role="TB_DETALLE_ORDEN_DE_PEDIDO" Type="Self.TB_DETALLE_ORDEN_DE_PEDIDO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Producto" />
+      </Principal>
+      <Dependent Role="TB_DETALLE_ORDEN_DE_PEDIDO">
+        <PropertyRef Name="ID_Poducto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_DETALL__Num_o__5812160E">
+    <End Role="TB_ORDEN_DE_PEDIDO" Type="Self.TB_ORDEN_DE_PEDIDO" Multiplicity="1" />
+    <End Role="TB_DETALLE_ORDEN_DE_PEDIDO" Type="Self.TB_DETALLE_ORDEN_DE_PEDIDO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_ORDEN_DE_PEDIDO">
+        <PropertyRef Name="Num_orden_de_pedido" />
+      </Principal>
+      <Dependent Role="TB_DETALLE_ORDEN_DE_PEDIDO">
+        <PropertyRef Name="Num_orden_de_pedido" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_INVENT__ID_Em__59FA5E80">
+    <End Role="TB_EMPLEADO" Type="Self.TB_EMPLEADO" Multiplicity="1" />
+    <End Role="TB_INVENTARIO" Type="Self.TB_INVENTARIO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_EMPLEADO">
+        <PropertyRef Name="ID_Empleado" />
+      </Principal>
+      <Dependent Role="TB_INVENTARIO">
+        <PropertyRef Name="ID_Empleado" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_ORDEN___ID_Em__59063A47">
+    <End Role="TB_EMPLEADO" Type="Self.TB_EMPLEADO" Multiplicity="1" />
+    <End Role="TB_ORDEN_DE_PEDIDO" Type="Self.TB_ORDEN_DE_PEDIDO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_EMPLEADO">
+        <PropertyRef Name="ID_Empleado" />
+      </Principal>
+      <Dependent Role="TB_ORDEN_DE_PEDIDO">
+        <PropertyRef Name="ID_Empleado" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_HISTOR__ID_Po__619B8048">
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="0..1" />
+    <End Role="TB_HISTORIAL_MOVIMIENTO" Type="Self.TB_HISTORIAL_MOVIMIENTO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Producto" />
+      </Principal>
+      <Dependent Role="TB_HISTORIAL_MOVIMIENTO">
+        <PropertyRef Name="ID_Producto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_ORDEN___ID_Pr__5629CD9C">
+    <End Role="TB_PROVEEDOR" Type="Self.TB_PROVEEDOR" Multiplicity="1" />
+    <End Role="TB_ORDEN_DE_PEDIDO" Type="Self.TB_ORDEN_DE_PEDIDO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PROVEEDOR">
+        <PropertyRef Name="ID_Proveedor" />
+      </Principal>
+      <Dependent Role="TB_ORDEN_DE_PEDIDO">
+        <PropertyRef Name="ID_Proveedor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_PRODUC__ID_Un__6754599E">
+    <End Role="TB_UNIDAD_DE_MEDIDA" Type="Self.TB_UNIDAD_DE_MEDIDA" Multiplicity="1" />
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_UNIDAD_DE_MEDIDA">
+        <PropertyRef Name="ID_Unidad_de_medida" />
+      </Principal>
+      <Dependent Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Unidad_de_medida" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_RECETA__ID_Po__5EBF139D">
+    <End Role="TB_PRODUCTO" Type="Self.TB_PRODUCTO" Multiplicity="1" />
+    <End Role="TB_RECETA_BEBIDA" Type="Self.TB_RECETA_BEBIDA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_PRODUCTO">
+        <PropertyRef Name="ID_Producto" />
+      </Principal>
+      <Dependent Role="TB_RECETA_BEBIDA">
+        <PropertyRef Name="ID_Poducto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TB_PROVEE__ID_Ub__66603565">
+    <End Role="TB_UBIGEO" Type="Self.TB_UBIGEO" Multiplicity="1" />
+    <End Role="TB_PROVEEDOR" Type="Self.TB_PROVEEDOR" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_UBIGEO">
+        <PropertyRef Name="ID_Ubigeo" />
+      </Principal>
+      <Dependent Role="TB_PROVEEDOR">
+        <PropertyRef Name="ID_Ubigeo" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="AyahuascaEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="TB_ABASTECIMIENTO" EntityType="Self.TB_ABASTECIMIENTO" />
+    <EntitySet Name="TB_BEBIDA" EntityType="Self.TB_BEBIDA" />
+    <EntitySet Name="TB_CATEGORIA" EntityType="Self.TB_CATEGORIA" />
+    <EntitySet Name="TB_DETALLE_ORDEN_DE_PEDIDO" EntityType="Self.TB_DETALLE_ORDEN_DE_PEDIDO" />
+    <EntitySet Name="TB_EMPLEADO" EntityType="Self.TB_EMPLEADO" />
+    <EntitySet Name="TB_HISTORIAL_MOVIMIENTO" EntityType="Self.TB_HISTORIAL_MOVIMIENTO" />
+    <EntitySet Name="TB_INVENTARIO" EntityType="Self.TB_INVENTARIO" />
+    <EntitySet Name="TB_ORDEN_DE_PEDIDO" EntityType="Self.TB_ORDEN_DE_PEDIDO" />
+    <EntitySet Name="TB_PRODUCTO" EntityType="Self.TB_PRODUCTO" />
+    <EntitySet Name="TB_PROVEEDOR" EntityType="Self.TB_PROVEEDOR" />
+    <EntitySet Name="TB_RECETA_BEBIDA" EntityType="Self.TB_RECETA_BEBIDA" />
+    <EntitySet Name="TB_UBIGEO" EntityType="Self.TB_UBIGEO" />
+    <EntitySet Name="TB_UNIDAD_DE_MEDIDA" EntityType="Self.TB_UNIDAD_DE_MEDIDA" />
+    <AssociationSet Name="FK__TB_ABASTE__ID_Po__5DCAEF64" Association="Self.FK__TB_ABASTE__ID_Po__5DCAEF64">
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+      <End Role="TB_ABASTECIMIENTO" EntitySet="TB_ABASTECIMIENTO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_ABASTE__ID_Pr__571DF1D5" Association="Self.FK__TB_ABASTE__ID_Pr__571DF1D5">
+      <End Role="TB_PROVEEDOR" EntitySet="TB_PROVEEDOR" />
+      <End Role="TB_ABASTECIMIENTO" EntitySet="TB_ABASTECIMIENTO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_RECETA__ID_Be__6477ECF3" Association="Self.FK__TB_RECETA__ID_Be__6477ECF3">
+      <End Role="TB_BEBIDA" EntitySet="TB_BEBIDA" />
+      <End Role="TB_RECETA_BEBIDA" EntitySet="TB_RECETA_BEBIDA" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_PRODUC__ID_Ca__656C112C" Association="Self.FK__TB_PRODUC__ID_Ca__656C112C">
+      <End Role="TB_CATEGORIA" EntitySet="TB_CATEGORIA" />
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_DETALL__ID_Po__60A75C0F" Association="Self.FK__TB_DETALL__ID_Po__60A75C0F">
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+      <End Role="TB_DETALLE_ORDEN_DE_PEDIDO" EntitySet="TB_DETALLE_ORDEN_DE_PEDIDO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_DETALL__Num_o__5812160E" Association="Self.FK__TB_DETALL__Num_o__5812160E">
+      <End Role="TB_ORDEN_DE_PEDIDO" EntitySet="TB_ORDEN_DE_PEDIDO" />
+      <End Role="TB_DETALLE_ORDEN_DE_PEDIDO" EntitySet="TB_DETALLE_ORDEN_DE_PEDIDO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_INVENT__ID_Em__59FA5E80" Association="Self.FK__TB_INVENT__ID_Em__59FA5E80">
+      <End Role="TB_EMPLEADO" EntitySet="TB_EMPLEADO" />
+      <End Role="TB_INVENTARIO" EntitySet="TB_INVENTARIO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_ORDEN___ID_Em__59063A47" Association="Self.FK__TB_ORDEN___ID_Em__59063A47">
+      <End Role="TB_EMPLEADO" EntitySet="TB_EMPLEADO" />
+      <End Role="TB_ORDEN_DE_PEDIDO" EntitySet="TB_ORDEN_DE_PEDIDO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_HISTOR__ID_Po__619B8048" Association="Self.FK__TB_HISTOR__ID_Po__619B8048">
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+      <End Role="TB_HISTORIAL_MOVIMIENTO" EntitySet="TB_HISTORIAL_MOVIMIENTO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_ORDEN___ID_Pr__5629CD9C" Association="Self.FK__TB_ORDEN___ID_Pr__5629CD9C">
+      <End Role="TB_PROVEEDOR" EntitySet="TB_PROVEEDOR" />
+      <End Role="TB_ORDEN_DE_PEDIDO" EntitySet="TB_ORDEN_DE_PEDIDO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_PRODUC__ID_Un__6754599E" Association="Self.FK__TB_PRODUC__ID_Un__6754599E">
+      <End Role="TB_UNIDAD_DE_MEDIDA" EntitySet="TB_UNIDAD_DE_MEDIDA" />
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_RECETA__ID_Po__5EBF139D" Association="Self.FK__TB_RECETA__ID_Po__5EBF139D">
+      <End Role="TB_PRODUCTO" EntitySet="TB_PRODUCTO" />
+      <End Role="TB_RECETA_BEBIDA" EntitySet="TB_RECETA_BEBIDA" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TB_PROVEE__ID_Ub__66603565" Association="Self.FK__TB_PROVEE__ID_Ub__66603565">
+      <End Role="TB_UBIGEO" EntitySet="TB_UBIGEO" />
+      <End Role="TB_PROVEEDOR" EntitySet="TB_PROVEEDOR" />
+    </AssociationSet>
+    <FunctionImport Name="usp_ListarOrdenes_Paginacion" ReturnType="Collection(AyahuascaModel.usp_ListarOrdenes_Paginacion_Result)">
+      <Parameter Name="ID_Proveedor" Mode="In" Type="String" />
+      <Parameter Name="ID_Empleado" Mode="In" Type="String" />
+      <Parameter Name="NumPag" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="usp_NumPag_ListarOrdenes_Paginacion">
+      <Parameter Name="ID_Proveedor" Mode="In" Type="String" />
+      <Parameter Name="ID_Empleado" Mode="In" Type="String" />
+      <Parameter Name="NUMPAGINAS" Mode="InOut" Type="Int32" />
+    </FunctionImport>
+    <EntitySet Name="TB_USUARIOS" EntityType="AyahuascaModel.TB_USUARIOS" />
+    <FunctionImport Name="usp_ListarOrdenesProveedor" ReturnType="Collection(AyahuascaModel.usp_ListarOrdenesProveedor_Result)">
+      <Parameter Name="idProveedor" Mode="In" Type="String" />
+    </FunctionImport>
+    <EntitySet Name="vw_Vistaordendepedido" EntityType="AyahuascaModel.vw_Vistaordendepedido" />
+    <EntitySet Name="vw_Vistaproveedor" EntityType="AyahuascaModel.vw_Vistaproveedor" />
+    <FunctionImport Name="Usp_ConsultarProveedor" ReturnType="Collection(AyahuascaModel.Usp_ConsultarProveedor_Result)">
+      <Parameter Name="ID_Proveedor" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="usp_ListarProveedor" ReturnType="Collection(AyahuascaModel.usp_ListarProveedor_Result)" />
+  </EntityContainer>
+  <ComplexType Name="usp_ListarOrdenes_Paginacion_Result">
+    <Property Type="String" Name="Num_orden_de_pedido" Nullable="false" MaxLength="6" />
+    <Property Type="DateTime" Name="Fec_orden_de_pedido" Nullable="false" Precision="16" />
+    <Property Type="Decimal" Name="Tot_orden_de_pedido" Nullable="false" Precision="19" />
+    <Property Type="String" Name="Raz_soc_proveedor" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="RUC_proveedor" Nullable="false" MaxLength="11" />
+    <Property Type="String" Name="Nom_empleado" Nullable="false" MaxLength="30" />
+    <Property Type="String" Name="Num_documento_identidad_empleado" Nullable="false" MaxLength="12" />
+    <Property Type="Int64" Name="NumOrden" Nullable="true" />
+  </ComplexType>
+  <EntityType Name="TB_USUARIOS">
+    <Key>
+      <PropertyRef Name="usuario" />
+    </Key>
+    <Property Name="usuario" Type="String" Nullable="false" MaxLength="5" FixedLength="false" Unicode="false" />
+    <Property Name="clave" Type="String" Nullable="false" MaxLength="5" FixedLength="false" Unicode="false" />
+    <Property Name="nivel_usuario" Type="Int32" />
+    <Property Name="estado" Type="Int32" Nullable="false" />
+    <Property Name="fecha_registro" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Usu_registro" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <ComplexType Name="usp_ListarOrdenesProveedor_Result">
+    <Property Type="String" Name="Num_orden_de_pedido" Nullable="false" MaxLength="6" />
+    <Property Type="Decimal" Name="Tot_orden_de_pedido" Nullable="false" Precision="19" />
+    <Property Type="DateTime" Name="Fec_orden_de_pedido" Nullable="false" Precision="16" />
+    <Property Type="String" Name="Nom_producto" Nullable="false" MaxLength="100" />
+    <Property Type="Decimal" Name="Prec_costo_producto" Nullable="true" Precision="19" />
+  </ComplexType>
+  <EntityType Name="vw_Vistaordendepedido">
+    <Key>
+      <PropertyRef Name="Num_orden_de_pedido" />
+      <PropertyRef Name="Tot_orden_de_pedido" />
+      <PropertyRef Name="Fec_orden_de_pedido" />
+      <PropertyRef Name="ID_Proveedor" />
+      <PropertyRef Name="Raz_soc_proveedor" />
+      <PropertyRef Name="ID_Producto" />
+      <PropertyRef Name="Nom_producto" />
+    </Key>
+    <Property Name="Num_orden_de_pedido" Type="String" Nullable="false" MaxLength="6" FixedLength="false" Unicode="true" />
+    <Property Name="Tot_orden_de_pedido" Type="Decimal" Nullable="false" Precision="19" Scale="4" />
+    <Property Name="Fec_orden_de_pedido" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="ID_Proveedor" Type="String" Nullable="false" MaxLength="10" FixedLength="true" Unicode="true" />
+    <Property Name="Raz_soc_proveedor" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="ID_Producto" Type="Int32" Nullable="false" />
+    <Property Name="Nom_producto" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Prec_costo_producto" Type="Decimal" Precision="19" Scale="4" />
+  </EntityType>
+  <EntityType Name="vw_Vistaproveedor">
+    <Key>
+      <PropertyRef Name="Cod_prv" />
+      <PropertyRef Name="Raz_soc_prv" />
+      <PropertyRef Name="Tel_prv" />
+      <PropertyRef Name="Ruc_Prv" />
+      <PropertyRef Name="Id_Ubigeo" />
+      <PropertyRef Name="Est_prv" />
+      <PropertyRef Name="Estado" />
+    </Key>
+    <Property Name="Cod_prv" Type="String" Nullable="false" MaxLength="10" FixedLength="true" Unicode="true" />
+    <Property Name="Raz_soc_prv" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Dir_prv" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Tel_prv" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Name="Ruc_Prv" Type="String" Nullable="false" MaxLength="11" FixedLength="true" Unicode="false" />
+    <Property Name="Contacto_prov" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Correo_prov" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Id_Ubigeo" Type="String" Nullable="false" MaxLength="6" FixedLength="true" Unicode="true" />
+    <Property Name="Departamento" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Provincia" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Distrito" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Registro" Type="DateTime" Precision="3" />
+    <Property Name="Usu_Registro" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fec_Ult_Mod" Type="DateTime" Precision="3" />
+    <Property Name="Usu_Ult_Mod" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Est_prv" Type="Int32" Nullable="false" />
+    <Property Name="Estado" Type="String" Nullable="false" MaxLength="11" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <ComplexType Name="Usp_ConsultarProveedor_Result">
+    <Property Type="String" Name="Cod_prv" Nullable="false" MaxLength="10" />
+    <Property Type="String" Name="Raz_soc_prv" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="Dir_prv" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Tel_prv" Nullable="false" MaxLength="15" />
+    <Property Type="String" Name="Ruc_Prv" Nullable="false" MaxLength="11" />
+    <Property Type="String" Name="Contacto_prov" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="Correo_prov" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Id_Ubigeo" Nullable="false" MaxLength="6" />
+    <Property Type="String" Name="Departamento" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="Provincia" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="Distrito" Nullable="true" MaxLength="255" />
+    <Property Type="DateTime" Name="Fec_Registro" Nullable="true" Precision="23" />
+    <Property Type="String" Name="Usu_Registro" Nullable="true" MaxLength="50" />
+    <Property Type="DateTime" Name="Fec_Ult_Mod" Nullable="true" Precision="23" />
+    <Property Type="String" Name="Usu_Ult_Mod" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="Est_prv" Nullable="false" />
+    <Property Type="String" Name="Estado" Nullable="false" MaxLength="11" />
+  </ComplexType>
+  <ComplexType Name="usp_ListarProveedor_Result">
+    <Property Type="String" Name="Cod_prv" Nullable="false" MaxLength="10" />
+    <Property Type="String" Name="Raz_soc_prv" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="Dir_prv" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Tel_prv" Nullable="false" MaxLength="15" />
+    <Property Type="String" Name="Ruc_Prv" Nullable="false" MaxLength="11" />
+    <Property Type="String" Name="Contacto_prov" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="Correo_prov" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Id_Ubigeo" Nullable="false" MaxLength="6" />
+    <Property Type="String" Name="Departamento" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="Provincia" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="Distrito" Nullable="true" MaxLength="255" />
+    <Property Type="DateTime" Name="Fec_Registro" Nullable="true" Precision="23" />
+    <Property Type="String" Name="Usu_Registro" Nullable="true" MaxLength="50" />
+    <Property Type="DateTime" Name="Fec_Ult_Mod" Nullable="true" Precision="23" />
+    <Property Type="String" Name="Usu_Ult_Mod" Nullable="true" MaxLength="50" />
+    <Property Type="Int32" Name="Est_prv" Nullable="false" />
+    <Property Type="String" Name="Estado" Nullable="false" MaxLength="11" />
+  </ComplexType>
+</Schema>

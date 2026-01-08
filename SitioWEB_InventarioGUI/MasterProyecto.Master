@@ -1,0 +1,98 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterProyecto.master.cs" Inherits="SitioWEB_InventarioGUI.MasterProyecto" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+  <meta charset="utf-8" />
+  <title>Ayahuasca</title>
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="Css/styles.css" rel="stylesheet" />
+
+     <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+
+<body>
+  <form id="form1" runat="server" style="height: 100%; margin: 0; padding: 0;">
+      <div class="layout-wrapper">
+
+  <nav class="navbar navbar-expand-lg w-100" style="padding: 0;">
+  <div class="w-100 d-flex justify-content-between align-items-center px-4">
+    <a class="navbar-brand" href="Default.aspx">
+      <img src="Images/ayahuascalogo.png" height="80" class="d-inline-block align-text-top">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="Default.aspx">Inicio</a>
+        </li>
+        <!-- consultas -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="consultasDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Consultas
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="consultasDropdown">
+            <li><a class="dropdown-item" href="WebConsultaProductos.aspx">Consulta Productos Bajo Stock</a></li>
+            <li><a class="dropdown-item" href="WebOrdenProveedor.aspx"> Consulta de Órdenes de Proveedor</a></li>
+          </ul>
+        </li>
+        <!-- consulta paginada -->
+        <li class="nav-item dropdown">
+          <a class="nav-link" href="WebOrdenPaginada.aspx">
+            Consulta Paginada
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Logout.aspx">Cerrar sesión</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <!-- aqui el contenido principal sin contenedor restrictivo -->
+    <div class="container my-5">
+      <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+    </div>
+
+
+<footer class="footer bg-dark text-white py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- columna1 -->
+      <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+        <img src="Images/ayahuascalogo.png" alt="Ayahuasca Logo" style="height:150px;">
+      </div>
+      <!-- columna2-->
+      <div class="col-md-4 text-center mb-3 mb-md-0">
+        <h6>Síguenos en redes</h6>
+        <div class="social-icons mb-2">
+          <a href="https://www.facebook.com/" target="_blank" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.tiktok.com/es/" target="_blank" class="text-white me-2"><i class="bi bi-tiktok"></i></a>
+          <a href="https://x.com/?lang=es" target="_blank" class="text-white"><i class="bi bi-twitter-x"></i></a>
+        </div>
+        <small>© Ayahuasca 2025 <br>Todos los derechos reservados</small>
+      </div>
+      <!-- columna3 -->
+      <div class="col-md-4 text-center text-md-end">
+        <h6>Contacto</h6>
+        <p class="mb-1"><i class="bi bi-envelope"></i> info@ayahuasca.com</p>
+        <p class="mb-1"><i class="bi bi-telephone"></i> +51 990 123 456</p>
+        <p class="mb-1"><i class="bi bi-geo-alt"></i> Av. Lima 123, Lima, Perú</p>
+        <p class="mb-0"><i class="bi bi-clock"></i> Lun - Dom: 18:00 - 03:00</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    </div>
+  </form>
+
+  <!-- scripts de bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

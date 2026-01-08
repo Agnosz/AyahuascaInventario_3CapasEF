@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{34642A0E-D130-428F-AA17-9F06EAC61069}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Inventario_ADO</RootNamespace>
+    <AssemblyName>Inventario_ADO</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ayahuasca.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ayahuasca.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Ayahuasca.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Ayahuasca.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ayahuasca.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="DashboardADO.cs" />
+    <Compile Include="EmpleadoADO.cs" />
+    <Compile Include="OrdenADO.cs" />
+    <Compile Include="ProductoADO.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProveedorADO.cs" />
+    <Compile Include="TB_ABASTECIMIENTO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_BEBIDA.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_CATEGORIA.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_DETALLE_ORDEN_DE_PEDIDO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_EMPLEADO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_HISTORIAL_MOVIMIENTO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_INVENTARIO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_ORDEN_DE_PEDIDO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_PRODUCTO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_PROVEEDOR.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_RECETA_BEBIDA.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_UBIGEO.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_UNIDAD_DE_MEDIDA.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TB_USUARIOS.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Usp_ConsultarProveedor_Result.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="usp_ListarOrdenesProveedor_Result.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="usp_ListarOrdenes_Paginacion_Result.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="usp_ListarProveedor_Result.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UsuarioADO.cs" />
+    <Compile Include="vw_Vistaordendepedido.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vw_Vistaproveedor.cs">
+      <DependentUpon>Ayahuasca.tt</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <EntityDeploy Include="Ayahuasca.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Ayahuasca.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="Ayahuasca.edmx.diagram">
+      <DependentUpon>Ayahuasca.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Inventario_BE\Inventario_BE.csproj">
+      <Project>{ec5ff1fa-8ae5-4159-8437-7c120d88ced6}</Project>
+      <Name>Inventario_BE</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Ayahuasca.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Ayahuasca.edmx</DependentUpon>
+      <LastGenOutput>Ayahuasca.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Ayahuasca.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Ayahuasca.edmx</DependentUpon>
+      <LastGenOutput>Ayahuasca.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

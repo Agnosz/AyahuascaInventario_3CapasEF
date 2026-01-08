@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="AyahuascaModelStoreContainer" CdmEntityContainer="AyahuascaEntities">
+    <EntitySetMapping Name="TB_ABASTECIMIENTO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_ABASTECIMIENTO">
+        <MappingFragment StoreEntitySet="TB_ABASTECIMIENTO">
+          <ScalarProperty Name="ID_Proveedor" ColumnName="ID_Proveedor" />
+          <ScalarProperty Name="ID_Poducto" ColumnName="ID_Poducto" />
+          <ScalarProperty Name="Prec_costo_producto" ColumnName="Prec_costo_producto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_BEBIDA">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_BEBIDA">
+        <MappingFragment StoreEntitySet="TB_BEBIDA">
+          <ScalarProperty Name="ID_Bebida" ColumnName="ID_Bebida" />
+          <ScalarProperty Name="Nom_bebida" ColumnName="Nom_bebida" />
+          <ScalarProperty Name="Tip_de_bebida" ColumnName="Tip_de_bebida" />
+          <ScalarProperty Name="Est_bebida" ColumnName="Est_bebida" />
+          <ScalarProperty Name="Foto_bebida" ColumnName="Foto_bebida" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_CATEGORIA">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_CATEGORIA">
+        <MappingFragment StoreEntitySet="TB_CATEGORIA">
+          <ScalarProperty Name="ID_Categoria" ColumnName="ID_Categoria" />
+          <ScalarProperty Name="Nom_categoria" ColumnName="Nom_categoria" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_DETALLE_ORDEN_DE_PEDIDO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_DETALLE_ORDEN_DE_PEDIDO">
+        <MappingFragment StoreEntitySet="TB_DETALLE_ORDEN_DE_PEDIDO">
+          <ScalarProperty Name="Num_orden_de_pedido" ColumnName="Num_orden_de_pedido" />
+          <ScalarProperty Name="ID_Poducto" ColumnName="ID_Poducto" />
+          <ScalarProperty Name="Cant_pedido_producto" ColumnName="Cant_pedido_producto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_EMPLEADO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_EMPLEADO">
+        <MappingFragment StoreEntitySet="TB_EMPLEADO">
+          <ScalarProperty Name="ID_Empleado" ColumnName="ID_Empleado" />
+          <ScalarProperty Name="Nom_Empleado" ColumnName="Nom_Empleado" />
+          <ScalarProperty Name="Ape_Empleado" ColumnName="Ape_Empleado" />
+          <ScalarProperty Name="Tipo_documento_de_identidad_empleado" ColumnName="Tipo_documento_de_identidad_empleado" />
+          <ScalarProperty Name="Num_documento_identidad_empleado" ColumnName="Num_documento_identidad_empleado" />
+          <ScalarProperty Name="Car_empleado" ColumnName="Car_empleado" />
+          <ScalarProperty Name="Fec_ingreso_empleado" ColumnName="Fec_ingreso_empleado" />
+          <ScalarProperty Name="Tel_empleado" ColumnName="Tel_empleado" />
+          <ScalarProperty Name="Email_empleado" ColumnName="Email_empleado" />
+          <ScalarProperty Name="Sexo_empleado" ColumnName="Sexo_empleado" />
+          <ScalarProperty Name="Dir_empleado" ColumnName="Dir_empleado" />
+          <ScalarProperty Name="Cont_adicional_empleado" ColumnName="Cont_adicional_empleado" />
+          <ScalarProperty Name="Foto_empleado" ColumnName="Foto_empleado" />
+          <ScalarProperty Name="Usr_Reg" ColumnName="Usr_Reg" />
+          <ScalarProperty Name="Fec_Reg" ColumnName="Fec_Reg" />
+          <ScalarProperty Name="Usr_Ult_Mod" ColumnName="Usr_Ult_Mod" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Est" ColumnName="Est" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_HISTORIAL_MOVIMIENTO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_HISTORIAL_MOVIMIENTO">
+        <MappingFragment StoreEntitySet="TB_HISTORIAL_MOVIMIENTO">
+          <ScalarProperty Name="ID_Historial_movimiento" ColumnName="ID_Historial_movimiento" />
+          <ScalarProperty Name="Tipo_movimiento" ColumnName="Tipo_movimiento" />
+          <ScalarProperty Name="ID_Producto" ColumnName="ID_Producto" />
+          <ScalarProperty Name="Fec_historial_de_movimiento" ColumnName="Fec_historial_de_movimiento" />
+          <ScalarProperty Name="Cant_historial_de_movimiento" ColumnName="Cant_historial_de_movimiento" />
+          <ScalarProperty Name="Usu_Registro" ColumnName="Usu_Registro" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_INVENTARIO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_INVENTARIO">
+        <MappingFragment StoreEntitySet="TB_INVENTARIO">
+          <ScalarProperty Name="ID_Inventario" ColumnName="ID_Inventario" />
+          <ScalarProperty Name="Tipo_inventario" ColumnName="Tipo_inventario" />
+          <ScalarProperty Name="Fec_inventario" ColumnName="Fec_inventario" />
+          <ScalarProperty Name="Cant_inicial_inventario" ColumnName="Cant_inicial_inventario" />
+          <ScalarProperty Name="Cant_ingreso_inventario" ColumnName="Cant_ingreso_inventario" />
+          <ScalarProperty Name="Cant_salida_inventario" ColumnName="Cant_salida_inventario" />
+          <ScalarProperty Name="Stk_final_fisico" ColumnName="Stk_final_fisico" />
+          <ScalarProperty Name="ID_Empleado" ColumnName="ID_Empleado" />
+          <ScalarProperty Name="Usr_Reg" ColumnName="Usr_Reg" />
+          <ScalarProperty Name="Fec_Reg" ColumnName="Fec_Reg" />
+          <ScalarProperty Name="Usr_Ult_Mod" ColumnName="Usr_Ult_Mod" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Est" ColumnName="Est" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_ORDEN_DE_PEDIDO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_ORDEN_DE_PEDIDO">
+        <MappingFragment StoreEntitySet="TB_ORDEN_DE_PEDIDO">
+          <ScalarProperty Name="Num_orden_de_pedido" ColumnName="Num_orden_de_pedido" />
+          <ScalarProperty Name="Tot_orden_de_pedido" ColumnName="Tot_orden_de_pedido" />
+          <ScalarProperty Name="Fec_orden_de_pedido" ColumnName="Fec_orden_de_pedido" />
+          <ScalarProperty Name="ID_Proveedor" ColumnName="ID_Proveedor" />
+          <ScalarProperty Name="ID_Empleado" ColumnName="ID_Empleado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_PRODUCTO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_PRODUCTO">
+        <MappingFragment StoreEntitySet="TB_PRODUCTO">
+          <ScalarProperty Name="ID_Producto" ColumnName="ID_Producto" />
+          <ScalarProperty Name="Nom_producto" ColumnName="Nom_producto" />
+          <ScalarProperty Name="ID_Categoria" ColumnName="ID_Categoria" />
+          <ScalarProperty Name="ID_Unidad_de_medida" ColumnName="ID_Unidad_de_medida" />
+          <ScalarProperty Name="Fac_medida_producto" ColumnName="Fac_medida_producto" />
+          <ScalarProperty Name="Pre_producto" ColumnName="Pre_producto" />
+          <ScalarProperty Name="Stk_actual" ColumnName="Stk_actual" />
+          <ScalarProperty Name="Est_producto" ColumnName="Est_producto" />
+          <ScalarProperty Name="Ctrl_diario" ColumnName="Ctrl_diario" />
+          <ScalarProperty Name="Usr_Reg" ColumnName="Usr_Reg" />
+          <ScalarProperty Name="Fec_Reg" ColumnName="Fec_Reg" />
+          <ScalarProperty Name="Usr_Ult_Mod" ColumnName="Usr_Ult_Mod" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Est" ColumnName="Est" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_PROVEEDOR">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_PROVEEDOR">
+        <MappingFragment StoreEntitySet="TB_PROVEEDOR">
+          <ScalarProperty Name="ID_Proveedor" ColumnName="ID_Proveedor" />
+          <ScalarProperty Name="RUC_proveedor" ColumnName="RUC_proveedor" />
+          <ScalarProperty Name="Raz_soc_proveedor" ColumnName="Raz_soc_proveedor" />
+          <ScalarProperty Name="Con_proveedor" ColumnName="Con_proveedor" />
+          <ScalarProperty Name="Tel_proveedor" ColumnName="Tel_proveedor" />
+          <ScalarProperty Name="Email_proveedor" ColumnName="Email_proveedor" />
+          <ScalarProperty Name="Dir_proveedor" ColumnName="Dir_proveedor" />
+          <ScalarProperty Name="Est_proveedor" ColumnName="Est_proveedor" />
+          <ScalarProperty Name="ID_Ubigeo" ColumnName="ID_Ubigeo" />
+          <ScalarProperty Name="Usr_Reg" ColumnName="Usr_Reg" />
+          <ScalarProperty Name="Fec_Reg" ColumnName="Fec_Reg" />
+          <ScalarProperty Name="Usr_Ult_Mod" ColumnName="Usr_Ult_Mod" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Est" ColumnName="Est" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_RECETA_BEBIDA">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_RECETA_BEBIDA">
+        <MappingFragment StoreEntitySet="TB_RECETA_BEBIDA">
+          <ScalarProperty Name="ID_Bebida" ColumnName="ID_Bebida" />
+          <ScalarProperty Name="Cant_producto_receta" ColumnName="Cant_producto_receta" />
+          <ScalarProperty Name="ID_Poducto" ColumnName="ID_Poducto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_UBIGEO">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_UBIGEO">
+        <MappingFragment StoreEntitySet="TB_UBIGEO">
+          <ScalarProperty Name="ID_Ubigeo" ColumnName="ID_Ubigeo" />
+          <ScalarProperty Name="IdDepa" ColumnName="IdDepa" />
+          <ScalarProperty Name="IdProv" ColumnName="IdProv" />
+          <ScalarProperty Name="IdDist" ColumnName="IdDist" />
+          <ScalarProperty Name="Departamento" ColumnName="Departamento" />
+          <ScalarProperty Name="Provincia" ColumnName="Provincia" />
+          <ScalarProperty Name="Distrito" ColumnName="Distrito" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TB_UNIDAD_DE_MEDIDA">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_UNIDAD_DE_MEDIDA">
+        <MappingFragment StoreEntitySet="TB_UNIDAD_DE_MEDIDA">
+          <ScalarProperty Name="ID_Unidad_de_medida" ColumnName="ID_Unidad_de_medida" />
+          <ScalarProperty Name="Nom_unidad_de_medida" ColumnName="Nom_unidad_de_medida" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="usp_ListarOrdenes_Paginacion" FunctionName="AyahuascaModel.Store.usp_ListarOrdenes_Paginacion">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="AyahuascaModel.usp_ListarOrdenes_Paginacion_Result">
+          <ScalarProperty Name="Num_orden_de_pedido" ColumnName="Num_orden_de_pedido" />
+          <ScalarProperty Name="Fec_orden_de_pedido" ColumnName="Fec_orden_de_pedido" />
+          <ScalarProperty Name="Tot_orden_de_pedido" ColumnName="Tot_orden_de_pedido" />
+          <ScalarProperty Name="Raz_soc_proveedor" ColumnName="Raz_soc_proveedor" />
+          <ScalarProperty Name="RUC_proveedor" ColumnName="RUC_proveedor" />
+          <ScalarProperty Name="Nom_empleado" ColumnName="Nom_empleado" />
+          <ScalarProperty Name="Num_documento_identidad_empleado" ColumnName="Num_documento_identidad_empleado" />
+          <ScalarProperty Name="NumOrden" ColumnName="NumOrden" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="usp_NumPag_ListarOrdenes_Paginacion" FunctionName="AyahuascaModel.Store.usp_NumPag_ListarOrdenes_Paginacion" />
+    <EntitySetMapping Name="TB_USUARIOS">
+      <EntityTypeMapping TypeName="AyahuascaModel.TB_USUARIOS">
+        <MappingFragment StoreEntitySet="TB_USUARIOS">
+          <ScalarProperty Name="Usu_registro" ColumnName="Usu_registro" />
+          <ScalarProperty Name="fecha_registro" ColumnName="fecha_registro" />
+          <ScalarProperty Name="estado" ColumnName="estado" />
+          <ScalarProperty Name="nivel_usuario" ColumnName="nivel_usuario" />
+          <ScalarProperty Name="clave" ColumnName="clave" />
+          <ScalarProperty Name="usuario" ColumnName="usuario" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="usp_ListarOrdenesProveedor" FunctionName="AyahuascaModel.Store.usp_ListarOrdenesProveedor">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="AyahuascaModel.usp_ListarOrdenesProveedor_Result">
+          <ScalarProperty Name="Num_orden_de_pedido" ColumnName="Num_orden_de_pedido" />
+          <ScalarProperty Name="Tot_orden_de_pedido" ColumnName="Tot_orden_de_pedido" />
+          <ScalarProperty Name="Fec_orden_de_pedido" ColumnName="Fec_orden_de_pedido" />
+          <ScalarProperty Name="Nom_producto" ColumnName="Nom_producto" />
+          <ScalarProperty Name="Prec_costo_producto" ColumnName="Prec_costo_producto" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="vw_Vistaordendepedido">
+      <EntityTypeMapping TypeName="AyahuascaModel.vw_Vistaordendepedido">
+        <MappingFragment StoreEntitySet="vw_Vistaordendepedido">
+          <ScalarProperty Name="Prec_costo_producto" ColumnName="Prec_costo_producto" />
+          <ScalarProperty Name="Nom_producto" ColumnName="Nom_producto" />
+          <ScalarProperty Name="ID_Producto" ColumnName="ID_Producto" />
+          <ScalarProperty Name="Raz_soc_proveedor" ColumnName="Raz_soc_proveedor" />
+          <ScalarProperty Name="ID_Proveedor" ColumnName="ID_Proveedor" />
+          <ScalarProperty Name="Fec_orden_de_pedido" ColumnName="Fec_orden_de_pedido" />
+          <ScalarProperty Name="Tot_orden_de_pedido" ColumnName="Tot_orden_de_pedido" />
+          <ScalarProperty Name="Num_orden_de_pedido" ColumnName="Num_orden_de_pedido" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vw_Vistaproveedor">
+      <EntityTypeMapping TypeName="AyahuascaModel.vw_Vistaproveedor">
+        <MappingFragment StoreEntitySet="vw_Vistaproveedor">
+          <ScalarProperty Name="Estado" ColumnName="Estado" />
+          <ScalarProperty Name="Est_prv" ColumnName="Est_prv" />
+          <ScalarProperty Name="Usu_Ult_Mod" ColumnName="Usu_Ult_Mod" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Usu_Registro" ColumnName="Usu_Registro" />
+          <ScalarProperty Name="Fec_Registro" ColumnName="Fec_Registro" />
+          <ScalarProperty Name="Distrito" ColumnName="Distrito" />
+          <ScalarProperty Name="Provincia" ColumnName="Provincia" />
+          <ScalarProperty Name="Departamento" ColumnName="Departamento" />
+          <ScalarProperty Name="Id_Ubigeo" ColumnName="Id_Ubigeo" />
+          <ScalarProperty Name="Correo_prov" ColumnName="Correo_prov" />
+          <ScalarProperty Name="Contacto_prov" ColumnName="Contacto_prov" />
+          <ScalarProperty Name="Ruc_Prv" ColumnName="Ruc_Prv" />
+          <ScalarProperty Name="Tel_prv" ColumnName="Tel_prv" />
+          <ScalarProperty Name="Dir_prv" ColumnName="Dir_prv" />
+          <ScalarProperty Name="Raz_soc_prv" ColumnName="Raz_soc_prv" />
+          <ScalarProperty Name="Cod_prv" ColumnName="Cod_prv" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="Usp_ConsultarProveedor" FunctionName="AyahuascaModel.Store.Usp_ConsultarProveedor">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="AyahuascaModel.Usp_ConsultarProveedor_Result">
+          <ScalarProperty Name="Cod_prv" ColumnName="Cod_prv" />
+          <ScalarProperty Name="Raz_soc_prv" ColumnName="Raz_soc_prv" />
+          <ScalarProperty Name="Dir_prv" ColumnName="Dir_prv" />
+          <ScalarProperty Name="Tel_prv" ColumnName="Tel_prv" />
+          <ScalarProperty Name="Ruc_Prv" ColumnName="Ruc_Prv" />
+          <ScalarProperty Name="Contacto_prov" ColumnName="Contacto_prov" />
+          <ScalarProperty Name="Correo_prov" ColumnName="Correo_prov" />
+          <ScalarProperty Name="Id_Ubigeo" ColumnName="Id_Ubigeo" />
+          <ScalarProperty Name="Departamento" ColumnName="Departamento" />
+          <ScalarProperty Name="Provincia" ColumnName="Provincia" />
+          <ScalarProperty Name="Distrito" ColumnName="Distrito" />
+          <ScalarProperty Name="Fec_Registro" ColumnName="Fec_Registro" />
+          <ScalarProperty Name="Usu_Registro" ColumnName="Usu_Registro" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Usu_Ult_Mod" ColumnName="Usu_Ult_Mod" />
+          <ScalarProperty Name="Est_prv" ColumnName="Est_prv" />
+          <ScalarProperty Name="Estado" ColumnName="Estado" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="usp_ListarProveedor" FunctionName="AyahuascaModel.Store.usp_ListarProveedor">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="AyahuascaModel.usp_ListarProveedor_Result">
+          <ScalarProperty Name="Cod_prv" ColumnName="Cod_prv" />
+          <ScalarProperty Name="Raz_soc_prv" ColumnName="Raz_soc_prv" />
+          <ScalarProperty Name="Dir_prv" ColumnName="Dir_prv" />
+          <ScalarProperty Name="Tel_prv" ColumnName="Tel_prv" />
+          <ScalarProperty Name="Ruc_Prv" ColumnName="Ruc_Prv" />
+          <ScalarProperty Name="Contacto_prov" ColumnName="Contacto_prov" />
+          <ScalarProperty Name="Correo_prov" ColumnName="Correo_prov" />
+          <ScalarProperty Name="Id_Ubigeo" ColumnName="Id_Ubigeo" />
+          <ScalarProperty Name="Departamento" ColumnName="Departamento" />
+          <ScalarProperty Name="Provincia" ColumnName="Provincia" />
+          <ScalarProperty Name="Distrito" ColumnName="Distrito" />
+          <ScalarProperty Name="Fec_Registro" ColumnName="Fec_Registro" />
+          <ScalarProperty Name="Usu_Registro" ColumnName="Usu_Registro" />
+          <ScalarProperty Name="Fec_Ult_Mod" ColumnName="Fec_Ult_Mod" />
+          <ScalarProperty Name="Usu_Ult_Mod" ColumnName="Usu_Ult_Mod" />
+          <ScalarProperty Name="Est_prv" ColumnName="Est_prv" />
+          <ScalarProperty Name="Estado" ColumnName="Estado" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+  </EntityContainerMapping>
+</Mapping>

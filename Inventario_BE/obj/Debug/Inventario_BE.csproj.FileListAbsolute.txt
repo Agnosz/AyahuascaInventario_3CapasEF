@@ -1,0 +1,36 @@
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\bin\Debug\Inventario_BE.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.AssemblyReference.cache
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.csproj.CoreCompileInputs.cache
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\Inventario_BE\obj\Debug\Inventario_BE.pdb

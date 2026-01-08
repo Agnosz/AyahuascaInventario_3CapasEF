@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|d:\\desarollo de aplicaciones 1\\ei_4\\ayahuascainventario_3capasef\\inventario_ado\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|solutionrelative:inventario_ado\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_bl\\dashboardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|solutionrelative:inventario_bl\\dashboardbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_ado\\dashboardado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|solutionrelative:inventario_ado\\dashboardado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_be\\dashboardbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|solutionrelative:inventario_be\\dashboardbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webconsultaproductos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webconsultaproductos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_bl\\productobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|solutionrelative:inventario_bl\\productobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_be\\productobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|solutionrelative:inventario_be\\productobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_ado\\productoado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|solutionrelative:inventario_ado\\productoado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webconsultaproductos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webconsultaproductos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_bl\\proveedorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|solutionrelative:inventario_bl\\proveedorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webordenproveedor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webordenproveedor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_be\\ordenbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5FF1FA-8AE5-4159-8437-7C120D88CED6}|Inventario_BE\\Inventario_BE.csproj|solutionrelative:inventario_be\\ordenbe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webordenproveedor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webordenproveedor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webordenpaginada.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webordenpaginada.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\masterproyecto.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\masterproyecto.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\sitioweb_inventariogui\\webordenpaginada.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38726EC9-F547-4590-BE2B-99C06C2081EC}|SitioWEB_InventarioGUI\\SitioWEB_InventarioGUI.csproj|solutionrelative:sitioweb_inventariogui\\webordenpaginada.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_bl\\ordenbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F7E2EE-AEF3-4C09-8F63-4F78D5AADDC0}|Inventario_BL\\Inventario_BL.csproj|solutionrelative:inventario_bl\\ordenbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\inventario_ado\\ordenado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34642A0E-D130-428F-AA17-9F06EAC61069}|Inventario_ADO\\Inventario_ADO.csproj|solutionrelative:inventario_ado\\ordenado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardBL.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\DashboardBL.cs",
+              "RelativeDocumentMoniker": "Inventario_BL\\DashboardBL.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\DashboardBL.cs",
+              "RelativeToolTip": "Inventario_BL\\DashboardBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:26:54.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProveedorBL.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\ProveedorBL.cs",
+              "RelativeDocumentMoniker": "Inventario_BL\\ProveedorBL.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\ProveedorBL.cs",
+              "RelativeToolTip": "Inventario_BL\\ProveedorBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T07:39:02.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebConsultaProductos.aspx.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebConsultaProductos.aspx.cs",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebConsultaProductos.aspx.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebConsultaProductos.aspx.cs",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebConsultaProductos.aspx.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T05:01:52.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductoBL.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\ProductoBL.cs",
+              "RelativeDocumentMoniker": "Inventario_BL\\ProductoBL.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\ProductoBL.cs",
+              "RelativeToolTip": "Inventario_BL\\ProductoBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:25:40.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductoBE.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\ProductoBE.cs",
+              "RelativeDocumentMoniker": "Inventario_BE\\ProductoBE.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\ProductoBE.cs",
+              "RelativeToolTip": "Inventario_BE\\ProductoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:19:44.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\Web.config",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\Web.config",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\Web.config",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-16T00:54:47.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\App.config",
+              "RelativeDocumentMoniker": "Inventario_ADO\\App.config",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\App.config",
+              "RelativeToolTip": "Inventario_ADO\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-16T00:59:26.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardBE.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\DashboardBE.cs",
+              "RelativeDocumentMoniker": "Inventario_BE\\DashboardBE.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\DashboardBE.cs",
+              "RelativeToolTip": "Inventario_BE\\DashboardBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:26:44.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardADO.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\DashboardADO.cs",
+              "RelativeDocumentMoniker": "Inventario_ADO\\DashboardADO.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\DashboardADO.cs",
+              "RelativeToolTip": "Inventario_ADO\\DashboardADO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:26:48.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductoADO.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\ProductoADO.cs",
+              "RelativeDocumentMoniker": "Inventario_ADO\\ProductoADO.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\ProductoADO.cs",
+              "RelativeToolTip": "Inventario_ADO\\ProductoADO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:16:12.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\Css\\styles.css",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\Css\\styles.css",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\Css\\styles.css",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\Css\\styles.css",
+              "ViewState": "AgIAAMcCAAAAAAAAAAAowNcCAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-16T01:09:26.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebConsultaProductos.aspx",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebConsultaProductos.aspx",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebConsultaProductos.aspx",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebConsultaProductos.aspx",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebConsultaProductos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-16T02:45:55.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebOrdenProveedor.aspx.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx.cs",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx.cs",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T05:05:56.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WebOrdenPaginada.aspx",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-15T18:08:50.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WebOrdenProveedor.aspx",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebOrdenProveedor.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-16T01:19:51.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrdenBE.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\OrdenBE.cs",
+              "RelativeDocumentMoniker": "Inventario_BE\\OrdenBE.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BE\\OrdenBE.cs",
+              "RelativeToolTip": "Inventario_BE\\OrdenBE.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:09:11.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MasterProyecto.Master",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\MasterProyecto.Master",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\MasterProyecto.Master",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\MasterProyecto.Master",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\MasterProyecto.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-16T01:19:16.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WebOrdenPaginada.aspx.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx.cs",
+              "RelativeDocumentMoniker": "SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx.cs",
+              "RelativeToolTip": "SitioWEB_InventarioGUI\\WebOrdenPaginada.aspx.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwDQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T20:17:39.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrdenBL.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\OrdenBL.cs",
+              "RelativeDocumentMoniker": "Inventario_BL\\OrdenBL.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_BL\\OrdenBL.cs",
+              "RelativeToolTip": "Inventario_BL\\OrdenBL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:09:14.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrdenADO.cs",
+              "DocumentMoniker": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\OrdenADO.cs",
+              "RelativeDocumentMoniker": "Inventario_ADO\\OrdenADO.cs",
+              "ToolTip": "D:\\Desarollo de aplicaciones 1\\EI_4\\AyahuascaInventario_3CapasEF\\Inventario_ADO\\OrdenADO.cs",
+              "RelativeToolTip": "Inventario_ADO\\OrdenADO.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwGEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:08:58.247Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+D:\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+C:\ISIL\DESARROLLO DE APLICACIONES 1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.Interfaces.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.ComponentModel.Annotations.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.Interfaces.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.ComponentModel.Annotations.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.xml
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.dll
+C:\prog\DAE1\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.Interfaces.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.ComponentModel.Annotations.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.xml
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+C:\Users\Juan Manuel Casas\Downloads\Sylabus\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.dll
+C:\Users\Juan Manuel Casas\Downloads\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\SitioWEB_InventarioGUI.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.exe.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csc.rsp
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.exe.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\csi.rsp
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Buffers.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Collections.Immutable.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Memory.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Numerics.Vectors.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Reflection.Metadata.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.exe.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\vbc.rsp
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\roslyn\VBCSCompiler.exe.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.Interfaces.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.ComponentModel.Annotations.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BE.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_BL.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EntityFramework.SqlServer.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\EPPlus.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Newtonsoft.Json.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Buffers.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Memory.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Numerics.Vectors.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\System.Security.Cryptography.Xml.xml
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.pdb
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\bin\Inventario_ADO.dll.config
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.AssemblyReference.cache
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.csproj.CoreCompileInputs.cache
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB.018D34D0.Up2Date
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.dll
+C:\prog\EI_4\AyahuascaInventario_3CapasEF\SitioWEB_InventarioGUI\obj\Debug\SitioWEB_InventarioGUI.pdb
